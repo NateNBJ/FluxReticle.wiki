@@ -1,3 +1,8 @@
+Unreleased Changes:
+
+* Updated compatibility to Starsector version 0.95a
+* Added: pressing K (by default) toggles "Strafe and turn to cursor" functionality, with appropriate audiovisual cues
+
 1.0.1
 
 * Improved reticle icon

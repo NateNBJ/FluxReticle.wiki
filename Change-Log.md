@@ -1,4 +1,4 @@
-Unreleased Changes:
+1.1.0:
 
 * Updated compatibility to Starsector version 0.95a
 * Added: pressing K (by default) toggles "Strafe and turn to cursor" functionality, with appropriate audiovisual cues

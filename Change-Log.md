@@ -1,4 +1,4 @@
-1.1.1 (unreleased)
+1.1.1
 
 * Fixed flux reticle being shown while the UI was hidden
 * Darkened the background of the reticle a bit to improve visibility

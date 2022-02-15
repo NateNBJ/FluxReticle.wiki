@@ -6,6 +6,7 @@
 	* "showReticleWhenInterfaceIsHidden"
 	* "showReticle" - Useful if you want to be able to toggle turn-to-cursor with a hotkey, but don't want the reticle cursor
 * Changed: turn-to-cursor settings are now remembered on a per hull type basis
+* Changed the default reticle color to match the vanilla cursor
 
 
 1.1.1

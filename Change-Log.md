@@ -1,4 +1,4 @@
-1.2.0 (UNRELEASED)
+1.2.0
 
 * Added glow around reticle to improve visibility
 * Added new settings:

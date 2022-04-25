@@ -1,3 +1,8 @@
+1.2.1
+
+* Fixed unchecking "Invert behavior of Strafe and turn to cursor button" setting on load
+
+
 1.2.0
 
 * Added glow around reticle to improve visibility
